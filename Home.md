@@ -12,7 +12,7 @@
 <img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/2af5db94-bb1f-4582-a3d4-b2f390fe0941" />
 
 Стопка книг
-<img width="1457" height="638" alt="image" src="https://github.com/user-attachments/assets/9a45958a-040c-4fa7-b0a8-684850238540" />
+<img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/9a45958a-040c-4fa7-b0a8-684850238540" />
 
 
 
