@@ -14,6 +14,34 @@
 Стопка книг
 <img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/9a45958a-040c-4fa7-b0a8-684850238540" />
 
+Держалка для свечки
+<img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/2d636511-0718-4316-98cd-f58184fee6b5" />
+
+Шляпа ведьмы
+<img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/21bfdffb-1fa4-44ac-8d1e-fa0995ff50c3" />
+
+Могила
+<img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/e37e9ee9-2c66-4b14-b66b-4a2a80c8a0cc" />
+
+Чучело
+<img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/e4d202f0-d7b1-41b4-b9db-276353542149" />
+
+ТЫКВМОСНТР
+<img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/fee5b86d-adac-4682-861e-38e30baee48c" />
+
+Мумия
+<img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/edebb585-9418-42dc-812e-453b092f4687" />
+
+Ворон
+<img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/5e382518-6503-44f8-b49b-816b030676f8" />
+
+Котел с борщом
+<img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/e2eb9932-766a-457f-9fcb-4b35a84bedaf" />
+
+Нечисть 
+<img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/f2426217-5d39-46c2-a495-cd4c516462b2" />
+
+
 
 
 
