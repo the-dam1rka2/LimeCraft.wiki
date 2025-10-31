@@ -5,10 +5,10 @@
 Кирка в красной жиже
 <img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/6b5ed7e7-4af4-48e2-8026-127e8213f5e5" />
 
-Меч в крови
+Кровавый меч
 <img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/3698b992-34dd-4849-95e3-11d46228f32e" />
 
-Черепка
+Черепки
 <img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/2af5db94-bb1f-4582-a3d4-b2f390fe0941" />
 
 Стопка книг
@@ -23,7 +23,7 @@
 Могила
 <img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/e37e9ee9-2c66-4b14-b66b-4a2a80c8a0cc" />
 
-Чучело
+Пугало
 <img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/e4d202f0-d7b1-41b4-b9db-276353542149" />
 
 ТЫКВМОСНТР
@@ -35,10 +35,10 @@
 Ворон
 <img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/5e382518-6503-44f8-b49b-816b030676f8" />
 
-Котел с борщом
+Кастрюля с борщом
 <img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/e2eb9932-766a-457f-9fcb-4b35a84bedaf" />
 
-Нечисть 
+Нечисть вылезает!
 <img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/f2426217-5d39-46c2-a495-cd4c516462b2" />
 
 
