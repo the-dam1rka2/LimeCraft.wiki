@@ -1,9 +1,35 @@
+<figure>
+                    <img src="recipe%20images/creeper_rising.png" alt="Creeper Rising crafting recipe and preview">
+                    <figcaption>
+                        <h3>Creeper Rising</h3>
+                        <p>Yoav TC</p>
+                        <a href="https://bde.gg/b/117156" target="_blank" rel="noopener">https://bde.gg/b/117156</a>
+                    </figcaption>
+                </figure>
+
+
+
+
+
+
+***
+
+<figure>
+                    <img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/9ca0ded5-fff3-4eff-8cc7-8657baeeee66" />
+                    <figcaption>
+                        <h3>Bloody Axe</h3>
+                        <p>Evoker523</p>
+                        <a href="https://bde.gg/b/7784" target="_blank" rel="noopener">https://bde.gg/b/7784</a>
+                    </figcaption>
+</figure>
+
+
 Топор Дровосека
-<img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/9ca0ded5-fff3-4eff-8cc7-8657baeeee66" />
+<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/9ca0ded5-fff3-4eff-8cc7-8657baeeee66" />
 
 
 Кирка в красной жиже
-<img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/6b5ed7e7-4af4-48e2-8026-127e8213f5e5" />
+<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/6b5ed7e7-4af4-48e2-8026-127e8213f5e5" />
 
 Кровавый меч
 <img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/3698b992-34dd-4849-95e3-11d46228f32e" />
@@ -41,7 +67,8 @@
 Нечисть вылезает!
 <img width="638" height="324" alt="image" src="https://github.com/user-attachments/assets/f2426217-5d39-46c2-a495-cd4c516462b2" />
 
+***
 
+<img width="256" height="159" alt="image" src="https://github.com/user-attachments/assets/f2426217-5d39-46c2-a495-cd4c516462b2" /><img width="256" height="159" alt="image" src="https://github.com/user-attachments/assets/f2426217-5d39-46c2-a495-cd4c516462b2" />
 
-
-# ыыы
+***
