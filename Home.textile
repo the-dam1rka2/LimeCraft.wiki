@@ -25,9 +25,10 @@
 |**Мумия**|<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/bd071f44-98fd-419c-8b1e-c1817a2ee088" />|
 |**Тыква с конфетами**|<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/6e378421-2f44-4ad5-a1d8-853f2ad1cff8" />|
 |**Двойная тыква с конфетами**|<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/f74fea8f-3450-4f6c-84a3-53b15a46fac4" />|
-|** **||
-|** **||
-|** **||
-|** **||
+|**Череп в колбе**|
+<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/e06a8f16-e4e6-4453-9ffb-40ad7b5a63f7" />|
+|**Скелетик**|<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/0b94f333-889a-4caf-ad0a-461c9100798b" />|
+|**Лежащий зомби**|<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/882ae35a-8939-464a-867e-0e7ed0e9d865" />|
+|**Вылезающий из того света крипер**|<img width="450" height="198" alt="image" src="https://github.com/user-attachments/assets/2206e2e0-6864-4e3a-a9d5-0b1fee03908c" />|
 
 
