@@ -13,20 +13,17 @@
 | **Пугало** | <img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/e4d202f0-d7b1-41b4-b9db-276353542149" /> |
 | **ТЫКВМОСНТР** | <img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/fee5b86d-adac-4682-861e-38e30baee48c" /> |
 | **Ворон** | <img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/5e382518-6503-44f8-b49b-816b030676f8" /> |
-| **Кастрюля с борщом** |<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/e2eb9932-766a-457f-9fcb-4b35a84bedaf" />|
-| **Нечисть вылезает!** |<img width="450" height="197" alt="image"src="https://github.com/user-attachments/assets/f2426217-5d39-46c2-a495-cd4c516462b2" />|
-| **Гроб** | 
-<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/0559285c-8cb7-4f6f-a2bd-ecc48b1c7de8" />|
-| **Паук** | 
-<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/5859e084-8e06-491a-ad41-a05fbc39280c" />|
+| **Кастрюля с борщом**|<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/e2eb9932-766a-457f-9fcb-4b35a84bedaf" />|
+| **Нечисть вылезает!**|<img width="450" height="197" alt="image"src="https://github.com/user-attachments/assets/f2426217-5d39-46c2-a495-cd4c516462b2" />|
+| **Гроб** | <img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/0559285c-8cb7-4f6f-a2bd-ecc48b1c7de8" />|
+| **Паук** | <img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/5859e084-8e06-491a-ad41-a05fbc39280c" />|
 |**Череп Душ**|<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/0f99bf68-efa2-45cb-a2af-0f18cc6e16cd" />|
 |**Колба с ядом**|<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/21db8c41-2a2a-41f1-bc0b-a20904d7230d" />|
 |**Метла**|<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/92efdd72-f70a-424a-b871-6d9eb004d745" />|
 |**Мумия**|<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/bd071f44-98fd-419c-8b1e-c1817a2ee088" />|
 |**Тыква с конфетами**|<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/6e378421-2f44-4ad5-a1d8-853f2ad1cff8" />|
 |**Двойная тыква с конфетами**|<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/f74fea8f-3450-4f6c-84a3-53b15a46fac4" />|
-|**Череп в колбе**|
-<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/e06a8f16-e4e6-4453-9ffb-40ad7b5a63f7" />|
+|**Череп в колбе**|<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/e06a8f16-e4e6-4453-9ffb-40ad7b5a63f7" />|
 |**Скелетик**|<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/0b94f333-889a-4caf-ad0a-461c9100798b" />|
 |**Лежащий зомби**|<img width="450" height="197" alt="image" src="https://github.com/user-attachments/assets/882ae35a-8939-464a-867e-0e7ed0e9d865" />|
 |**Вылезающий из того света крипер**|<img width="450" height="198" alt="image" src="https://github.com/user-attachments/assets/2206e2e0-6864-4e3a-a9d5-0b1fee03908c" />|
